@@ -82,5 +82,5 @@ After fine-tuning, repeat the same configuration. Compare success, formatting fa
 Run folder relative to the project root:
 
 ```text
-eval/runs/unsloth--Qwen3.5-4B/bf16/cnowak/baseline_01/
+eval/runs/unsloth--Qwen3.5-4B/bf16/level_5/baseline_01/
 ```

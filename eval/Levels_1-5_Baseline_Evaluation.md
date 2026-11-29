@@ -1,10 +1,14 @@
 # FT09 Baseline Evaluation: Levels 1–5
 
-Qwen3.5-4B solved **0 of 25 attempts** on Levels 1–5 before fine-tuning. It sometimes found interactive tiles, but on every level it misread the board, repeated clicks without effect and produced many replies in an invalid format. Details and further examples are in the per-level reports in `eval/reports/`.
+Qwen3.5-4B solved **0 of 25 attempts** on Levels 1–5 before fine-tuning. It sometimes found interactive tiles, but on every level it misread the board, repeated clicks without effect and produced many replies in an invalid format. Details and further examples are in the per-level reports in `reports/`.
+
+These results cover Levels 1–5. Level 6 has not yet been evaluated.
 
 ## Evaluation setup
 
 All runs used the same code (commit `68a0680`), prompt and settings: `unsloth/Qwen3.5-4B` (revision `3764fa35…`, BF16), temperature 1.0, top p 0.8, top k 20, at most 1,024 generated tokens per reply, thinking disabled. Each turn's input was the current screenshot (512 × 512), the text grid, previous-click feedback and the model's own memory. Each level was played five times from a fresh board with empty memory, with up to two retries after an invalid reply. The turn limit is the baseline action count multiplied by 1.5, rounded up. Levels 1–2 ran on an NVIDIA A100 MIG 1g.10gb, Levels 3–5 on an NVIDIA RTX 4000 Ada; the package versions were identical.
+
+The original configuration for each session is saved with its logs in `runs/`.
 
 ## Results
 
@@ -33,7 +37,7 @@ All 25 attempts reached the turn limit, with no timeouts or technical failures. 
 
 ## Response formatting and truncation
 
-**What counts as a valid reply.** A reply is accepted only if it consists of a `REASONING:` line, an `ACTION: ACTION6 x y` line with integer coordinates from 0 to 63 and an optional `MEMORY:` line, in this order and with nothing else. Blank lines between the fields and end-of-sequence tokens are ignored. Replies cut off at the token limit are rejected. The click is executed automatically, so the action must be extracted without guessing: a reply with prose instead of an `ACTION` line, several actions or fields in another order cannot be executed reliably. The same format is used for the fine-tuning data, so the rule stays fixed for the comparison after fine-tuning. Blank lines are tolerated because they carry no meaning; rejecting them would measure whitespace rather than play.
+**What counts as a valid reply.** A reply is accepted only if it consists of a `REASONING:` line, an `ACTION: ACTION6 x y` line with integer coordinates from 0 to 63 and an optional `MEMORY:` line, in this order and with nothing else. Blank lines between the fields and end-of-sequence tokens are ignored. Replies cut off at the token limit are rejected. Our parser rejected replies with additional prose, several actions or a different field order. Some rejected replies still contained a clear action, so formatting problems also affected the results. The same format is used for the fine-tuning data, so the rule stays fixed for the comparison after fine-tuning. Blank lines are tolerated because they carry no meaning; rejecting them would measure whitespace rather than play.
 
 43.4% of all requests were rejected. About half of the rejected replies (452 of 921) were cut off at the 1,024-token limit. Most of the rest omitted the `ACTION` line or placed `MEMORY` before `ACTION`. Retries recovered many failures, leaving 87 of 1,290 turns without an executed click.
 

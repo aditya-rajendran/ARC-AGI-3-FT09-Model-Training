@@ -82,7 +82,7 @@ After fine-tuning, repeat the same configuration. Compare success, formatting fa
 Run folder relative to the project root:
 
 ```text
-eval/runs/unsloth--Qwen3.5-4B/bf16/bkatsiaryna/baseline_01/
+eval/runs/unsloth--Qwen3.5-4B/bf16/levels_3_4/baseline_01/
 ```
 
 The review uses Level 4 attempt files 001–005 and their summaries, Level 4 entries in `requests.jsonl`, and the saved `config.json` and `system_prompt.txt`. Game behaviour was checked against the local `ft09.py` source and saved board states. The source was used for review, not supplied as rules to the evaluated model.

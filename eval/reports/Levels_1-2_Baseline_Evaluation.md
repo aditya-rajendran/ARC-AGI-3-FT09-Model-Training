@@ -1,7 +1,7 @@
 # FT09 baseline: error analysis for Levels 1 and 2
 
 Model `unsloth/Qwen3.5-4B` (BF16, revision `3764fa35…`), before fine-tuning. Code at commit `68a0680`, `max_new_tokens` 1024, temperature 1.0. GPU: NVIDIA A100-SXM4-80GB MIG 1g.10gb.
-Run folder: `eval/runs/unsloth--Qwen3.5-4B/bf16/arajendran/baseline_01/`. Five attempts per level. The decision-turn limit is 65 on Level 1 and 18 on Level 2.
+Run folder: `eval/runs/unsloth--Qwen3.5-4B/bf16/levels_1_2/baseline_01/`. Five attempts per level. The decision-turn limit is 65 on Level 1 and 18 on Level 2.
 
 Metrics come from `requests.jsonl`, using the same checks as the Level 5 analysis. The result of a click is taken from the `Previous click` line of the next request. Example turns are given as **A**ttempt / **T**urn.
 
