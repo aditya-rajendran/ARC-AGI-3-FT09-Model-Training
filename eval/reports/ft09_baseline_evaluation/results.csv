@@ -1,0 +1,26 @@
+model,level,attempt,seed,solved,decision_turns,executed_clicks,invalid_turns,invalid_replies,timeouts,timeout_mode,requests,generated_tokens_known,token_usage_complete,temperature,turn_limit,stop_reason,elapsed_seconds,error,records_file
+unsloth/Qwen3.5-4B,1,1,2235,False,65,63,2,49,0,local inference,112,44927,True,1.0,65,turn_limit,2171.647,,ft09_level_1_attempt_001.parquet
+unsloth/Qwen3.5-4B,1,2,2236,False,65,61,4,39,0,local inference,100,41147,True,1.0,65,turn_limit,1954.68,,ft09_level_1_attempt_002.parquet
+unsloth/Qwen3.5-4B,1,3,2237,False,65,63,2,47,0,local inference,110,40058,True,1.0,65,turn_limit,1909.959,,ft09_level_1_attempt_003.parquet
+unsloth/Qwen3.5-4B,1,4,2238,False,65,63,2,39,0,local inference,102,40061,True,1.0,65,turn_limit,1906.025,,ft09_level_1_attempt_004.parquet
+unsloth/Qwen3.5-4B,1,5,2239,False,65,61,4,32,0,local inference,93,31804,True,1.0,65,turn_limit,1521.01,,ft09_level_1_attempt_005.parquet
+unsloth/Qwen3.5-4B,2,1,3235,False,18,18,0,9,0,local inference,27,8700,True,1.0,18,turn_limit,416.809,,ft09_level_2_attempt_001.parquet
+unsloth/Qwen3.5-4B,2,2,3236,False,18,17,1,13,0,local inference,30,12518,True,1.0,18,turn_limit,594.217,,ft09_level_2_attempt_002.parquet
+unsloth/Qwen3.5-4B,2,3,3237,False,18,16,2,15,0,local inference,31,13101,True,1.0,18,turn_limit,621.169,,ft09_level_2_attempt_003.parquet
+unsloth/Qwen3.5-4B,2,4,3238,False,18,18,0,15,0,local inference,33,11756,True,1.0,18,turn_limit,560.572,,ft09_level_2_attempt_004.parquet
+unsloth/Qwen3.5-4B,2,5,3239,False,18,17,1,16,0,local inference,33,15405,True,1.0,18,turn_limit,728.376,,ft09_level_2_attempt_005.parquet
+unsloth/Qwen3.5-4B,3,1,4235,False,35,33,2,20,0,local inference,53,21507,True,1.0,35,turn_limit,687.687,,ft09_level_3_attempt_001.parquet
+unsloth/Qwen3.5-4B,3,2,4236,False,35,32,3,31,0,local inference,63,25557,True,1.0,35,turn_limit,790.197,,ft09_level_3_attempt_002.parquet
+unsloth/Qwen3.5-4B,3,3,4237,False,35,31,4,30,0,local inference,61,27606,True,1.0,35,turn_limit,850.713,,ft09_level_3_attempt_003.parquet
+unsloth/Qwen3.5-4B,3,4,4238,False,35,31,4,22,0,local inference,53,21558,True,1.0,35,turn_limit,667.091,,ft09_level_3_attempt_004.parquet
+unsloth/Qwen3.5-4B,3,5,4239,False,35,35,0,15,0,local inference,50,15028,True,1.0,35,turn_limit,470.288,,ft09_level_3_attempt_005.parquet
+unsloth/Qwen3.5-4B,4,1,5235,False,42,40,2,35,0,local inference,75,27872,True,1.0,42,turn_limit,864.133,,ft09_level_4_attempt_001.parquet
+unsloth/Qwen3.5-4B,4,2,5236,False,42,38,4,28,0,local inference,66,25583,True,1.0,42,turn_limit,792.467,,ft09_level_4_attempt_002.parquet
+unsloth/Qwen3.5-4B,4,3,5237,False,42,36,6,39,0,local inference,75,33016,True,1.0,42,turn_limit,1018.267,,ft09_level_4_attempt_003.parquet
+unsloth/Qwen3.5-4B,4,4,5238,False,42,40,2,22,0,local inference,62,21414,True,1.0,42,turn_limit,666.372,,ft09_level_4_attempt_004.parquet
+unsloth/Qwen3.5-4B,4,5,5239,False,42,40,2,35,0,local inference,75,35061,True,1.0,42,turn_limit,1080.188,,ft09_level_4_attempt_005.parquet
+unsloth/Qwen3.5-4B,5,1,6235,False,98,90,8,62,0,local inference,152,61823,True,1.0,98,turn_limit,1925.186,,ft09_level_5_attempt_001.parquet
+unsloth/Qwen3.5-4B,5,2,6236,False,98,90,8,84,0,local inference,174,77935,True,1.0,98,turn_limit,2406.141,,ft09_level_5_attempt_002.parquet
+unsloth/Qwen3.5-4B,5,3,6237,False,98,91,7,70,0,local inference,161,67444,True,1.0,98,turn_limit,2086.713,,ft09_level_5_attempt_003.parquet
+unsloth/Qwen3.5-4B,5,4,6238,False,98,88,10,81,0,local inference,169,72289,True,1.0,98,turn_limit,2235.25,,ft09_level_5_attempt_004.parquet
+unsloth/Qwen3.5-4B,5,5,6239,False,98,91,7,73,0,local inference,164,58039,True,1.0,98,turn_limit,1805.043,,ft09_level_5_attempt_005.parquet

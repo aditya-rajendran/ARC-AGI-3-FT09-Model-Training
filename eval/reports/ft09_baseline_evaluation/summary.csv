@@ -1,0 +1,6 @@
+level,attempts,solved,success_rate,average_clicks_when_solved,average_generated_tokens,invalid_replies,timeouts,technical_failures
+1,5,0,0.0,,39599.4,206,0,0
+2,5,0,0.0,,12296.0,68,0,0
+3,5,0,0.0,,22251.2,118,0,0
+4,5,0,0.0,,28589.2,159,0,0
+5,5,0,0.0,,67506.0,370,0,0
