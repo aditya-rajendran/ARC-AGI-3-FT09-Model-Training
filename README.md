@@ -22,6 +22,6 @@ Dependencies are installed in the notebook cells. See [notebook instructions](no
 
 [Game rules](docs/RULES.md) and [prompt experiments](docs/PROMPT_EXPERIMENTS.md) are in `docs/`.
 
-Shared functions remain in the project root: `ft09_shared.py` handles the game and recording, `ft09_models.py` connects the models, and `data_pipeline.py` handles Parquet records.
+Shared functions remain in the project root: `ft09_shared.py` handles the game and recording, `ft09_models.py` connects the models, `data_pipeline.py` handles Parquet records, and `training_data.py` converts those records into fine-tuning conversations.
 
 The [original notebook](notebooks/archive/Exploring_ARC_AGI_SDK_FT09.ipynb) is archived with its earlier code and saved outputs. Use notebooks 01–03 for new work.

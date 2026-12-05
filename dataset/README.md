@@ -24,3 +24,13 @@ Training data for fine-tuning a VLM to play the ARC-AGI-3 game FT09.
 | 3 | 35 | 7 | Treated markers as rotating "dice", many clicks without effect, repeated toggling of the same tile, 17 invalid steps (output could not be parsed) |
 | 4 | 42 | 7 | Hallucinated "vanish" rule, repeated clicks, lost the rule later |
 | 5 | 61 | 8 | Wrong goal ("make all green"), colour confusion, 7 invalid steps |
+
+## 4. Fine-tuning conversion
+
+`training_data.py` turns this merged file into conversations for the fine-tuning notebook.
+
+- Input: the baseline system prompt, the screenshot before the click, the text grid, the previous click and the memory already available.
+- Target: `REASONING`, `ACTION: ACTION6 x y` and the updated `MEMORY`.
+- The current click's result and the after-image are not inputs.
+- Validation is a whole attempt, never a single step. Attempts **103** and **302** on each of levels 1–5 are validation (125 steps). The other 30 attempts are training (405 steps). The list is `training_splits.json`.
+- Editor levels go in `dataset/editor/` and stay out of this file. `prepare_editor_dataset()` uses the same conversion.

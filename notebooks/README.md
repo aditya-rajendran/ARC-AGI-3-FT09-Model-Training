@@ -6,7 +6,7 @@
 | [02_data_collection.ipynb](02_data_collection.ipynb) | Human/LLM-assisted recording, dataset merge and ZIP export | `dataset/` |
 | [03_baseline_evaluation.ipynb](03_baseline_evaluation.ipynb) | Local Unsloth VLM evaluation before fine-tuning | `eval/runs/` |
 
-Shared functions: `ft09_shared.py`. Model connections: `ft09_models.py`. Recording/Parquet: `data_pipeline.py`. The [archived notebook](archive/Exploring_ARC_AGI_SDK_FT09.ipynb) keeps earlier runs and is for reference; use notebooks 01–03 for new work.
+Shared functions: `ft09_shared.py`. Model connections: `ft09_models.py`. Recording/Parquet: `data_pipeline.py`. Fine-tuning conversations and the fixed train/validation split: `training_data.py` (`load_original_splits`, `trainer_messages`). Editor levels use `load_editor_splits` after they are saved in `dataset/editor/`. The [archived notebook](archive/Exploring_ARC_AGI_SDK_FT09.ipynb) keeps earlier runs and is for reference; use notebooks 01–03 for new work.
 
 Open a notebook from this folder. It finds the project root automatically and saves outputs in the root-level folders shown above. Install dependencies using the notebook cell, then restart the kernel. Evaluation requires a university CUDA GPU. Default: Qwen3.5-4B, BF16; precision is configurable. Start with the Level 1 three-turn check in two sessions. Once verified, freeze the setup/tag `eval-v1`, set `PHASE = "baseline"` and select assigned levels. Official batches use five attempts at temperature 1.0 and full per-level limits. Level 6 is separate.
 
