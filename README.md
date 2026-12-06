@@ -9,6 +9,7 @@ Multimodal AI course project: collect reasoning traces for FT09, evaluate a VLM,
 | [01 Prompt experiments](notebooks/01_prompt_experiments.ipynb) | Try prompts through the LISA API or another compatible API. |
 | [02 Data collection](notebooks/02_data_collection.ipynb) | Record attempts, merge the training data and export the dataset ZIP. |
 | [03 Baseline evaluation](notebooks/03_baseline_evaluation.ipynb) | Run and inspect the local Qwen baseline on the university GPU cluster. |
+| [05 Editor levels](notebooks/05_editor_levels.ipynb) | Create and test editor puzzles, then record their attempts. |
 
 Dependencies are installed in the notebook cells. See [notebook instructions](notebooks/README.md) for running and resuming attempts.
 
@@ -24,4 +25,4 @@ Dependencies are installed in the notebook cells. See [notebook instructions](no
 
 Shared functions remain in the project root: `ft09_shared.py` handles the game and recording, `ft09_models.py` connects the models, `data_pipeline.py` handles Parquet records, and `training_data.py` converts those records into fine-tuning conversations.
 
-The [original notebook](notebooks/archive/Exploring_ARC_AGI_SDK_FT09.ipynb) is archived with its earlier code and saved outputs. Use notebooks 01–03 for new work.
+The [original notebook](notebooks/archive/Exploring_ARC_AGI_SDK_FT09.ipynb) is archived with its earlier code and saved outputs. Use the task notebooks above for new work.
