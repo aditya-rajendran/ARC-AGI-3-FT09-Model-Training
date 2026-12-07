@@ -5,6 +5,7 @@
 | [01_prompt_experiments.ipynb](01_prompt_experiments.ipynb) | Prompt experiments through a compatible API | `experiments/` |
 | [02_data_collection.ipynb](02_data_collection.ipynb) | Human/LLM-assisted recording, dataset merge and ZIP export | `dataset/` |
 | [03_baseline_evaluation.ipynb](03_baseline_evaluation.ipynb) | Local Unsloth VLM evaluation before fine-tuning | `eval/runs/` |
+| [04_finetuning.ipynb](04_finetuning.ipynb) | LoRA fine-tuning on Levels 1–5 & on editor levels | `finetune/` |
 | [05_editor_levels.ipynb](05_editor_levels.ipynb) | Edit and test new FT09 levels, then record attempts | `environment_files/ft09edit/`, `dataset/editor/` |
 
 Editor helpers: `ft09_editor.py`. Shared functions: `ft09_shared.py`. Model connections: `ft09_models.py`. Recording/Parquet: `data_pipeline.py`. Fine-tuning conversations and the fixed train/validation split: `training_data.py` (`load_original_splits`, `trainer_messages`). Editor levels use `load_editor_splits` after they are saved in `dataset/editor/`. The [archived notebook](archive/Exploring_ARC_AGI_SDK_FT09.ipynb) keeps earlier runs and is for reference; use the task notebooks above for new work.
