@@ -85,9 +85,32 @@
     "split_file": "dataset/training_splits.json"
   },
   "editor": {
-    "status": "waiting",
-    "directory": "dataset/editor",
-    "detail": "No editor-level Parquet files yet. The same conversion runs when they are added."
+    "status": "ready",
+    "examples": 205,
+    "images_opened": 205,
+    "targets_parsed": 205,
+    "fields_flattened_to_one_line": 0,
+    "steps_following_a_gap": [],
+    "outcome_leaks": 0,
+    "missing_fields": 0,
+    "files": [
+      "dataset/editor/ft09_editor_101_attempt_001.parquet",
+      "dataset/editor/ft09_editor_101_attempt_002.parquet",
+      "dataset/editor/ft09_editor_101_attempt_003.parquet",
+      "dataset/editor/ft09_editor_101_attempt_004.parquet",
+      "dataset/editor/ft09_editor_102_attempt_001.parquet",
+      "dataset/editor/ft09_editor_102_attempt_002.parquet",
+      "dataset/editor/ft09_editor_102_attempt_003.parquet",
+      "dataset/editor/ft09_editor_102_attempt_004.parquet",
+      "dataset/editor/ft09_editor_103_attempt_001.parquet",
+      "dataset/editor/ft09_editor_103_attempt_002.parquet",
+      "dataset/editor/ft09_editor_103_attempt_003.parquet",
+      "dataset/editor/ft09_editor_103_attempt_004.parquet"
+    ],
+    "notes": [],
+    "training_steps": 154,
+    "validation_steps": 51,
+    "split_file": "dataset/editor/training_splits.json"
   },
   "submission": {
     "status": "waiting",
