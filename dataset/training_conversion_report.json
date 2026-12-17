@@ -113,9 +113,8 @@
     "split_file": "dataset/editor/training_splits.json"
   },
   "submission": {
-    "status": "waiting",
-    "present": [],
-    "missing": [
+    "status": "ready",
+    "present": [
       "notebook",
       "original_adapter",
       "original_settings",
@@ -123,6 +122,7 @@
       "editor_adapter",
       "editor_settings",
       "editor_log"
-    ]
+    ],
+    "missing": []
   }
 }
