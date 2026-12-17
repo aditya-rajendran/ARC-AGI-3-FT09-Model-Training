@@ -24,3 +24,6 @@ Thumbs.db
 # Local backups and Anaconda workspace state
 _local_backup/
 anaconda_projects/
+
+# Audit exports
+audit/
