@@ -1,0 +1,108 @@
+{
+  "files": [
+    "dataset/editor/ft09_editor_101_attempt_001.parquet",
+    "dataset/editor/ft09_editor_101_attempt_002.parquet",
+    "dataset/editor/ft09_editor_101_attempt_003.parquet",
+    "dataset/editor/ft09_editor_101_attempt_004.parquet",
+    "dataset/editor/ft09_editor_102_attempt_001.parquet",
+    "dataset/editor/ft09_editor_102_attempt_002.parquet",
+    "dataset/editor/ft09_editor_102_attempt_003.parquet",
+    "dataset/editor/ft09_editor_102_attempt_004.parquet",
+    "dataset/editor/ft09_editor_103_attempt_001.parquet",
+    "dataset/editor/ft09_editor_103_attempt_002.parquet",
+    "dataset/editor/ft09_editor_103_attempt_003.parquet",
+    "dataset/editor/ft09_editor_103_attempt_004.parquet"
+  ],
+  "sha256": {
+    "dataset/editor/ft09_editor_101_attempt_001.parquet": "ba3177252ce9e5920725eff02ecc9da16b3f91a3a4051002c8a3104d629578ff",
+    "dataset/editor/ft09_editor_101_attempt_002.parquet": "a568bded5fcc4e41b63b88c7778665ca42632e7f61b60cc2627b00b709908a5b",
+    "dataset/editor/ft09_editor_101_attempt_003.parquet": "3a70930e65fb21d9939105af429d8ba5ab23b203c04a36c42968a3c1bb8d2f9a",
+    "dataset/editor/ft09_editor_101_attempt_004.parquet": "71b4f85a7df653209987a4b5c249ecf040f8356654613564799fadef3fefd0bd",
+    "dataset/editor/ft09_editor_102_attempt_001.parquet": "482f22da30000a2b60b2d591ebe70577e8e2435960889affe26cecfed6e800a4",
+    "dataset/editor/ft09_editor_102_attempt_002.parquet": "e4e1801645fe2332e74a2607f4157e2b22fbd4e5f6ca80aa97b5defb6bfc1f34",
+    "dataset/editor/ft09_editor_102_attempt_003.parquet": "96e385fcd90ded08aaf44c6bebc757540e58f85bb4797d35378732a93a771993",
+    "dataset/editor/ft09_editor_102_attempt_004.parquet": "6b85a80ef49ec32160e123ba7c7b50ca9d6c7b0e73fc34f3ea26bac8b3c15fcf",
+    "dataset/editor/ft09_editor_103_attempt_001.parquet": "0b69c12ff36f8c19f39874e2f6afae2d8ec7b93a70ae336b414783a20736be54",
+    "dataset/editor/ft09_editor_103_attempt_002.parquet": "e912be01bb8fad8db6bc91ae7c85ff622801562353a0e6ec84024423ebbdff29",
+    "dataset/editor/ft09_editor_103_attempt_003.parquet": "4bb13d34a4f724c2c5e6756c4ba14d78fa55a76c7fc9e59bbb873cababb54065",
+    "dataset/editor/ft09_editor_103_attempt_004.parquet": "a50078daca729c1ec457d3cdabd499977712daffd3ad4974f336658b718dc5e8"
+  },
+  "rule": "For each editor level with at least two attempts, the highest attempt id is validation. All steps of an attempt stay together. Editor rows stay out of the Levels 1\u20135 file.",
+  "notes": [],
+  "training_attempts": [
+    {
+      "level": 101,
+      "attempt": 1,
+      "source": "human",
+      "steps": 9
+    },
+    {
+      "level": 101,
+      "attempt": 2,
+      "source": "human",
+      "steps": 9
+    },
+    {
+      "level": 101,
+      "attempt": 3,
+      "source": "llm-assisted",
+      "steps": 9
+    },
+    {
+      "level": 102,
+      "attempt": 1,
+      "source": "human",
+      "steps": 20
+    },
+    {
+      "level": 102,
+      "attempt": 2,
+      "source": "human",
+      "steps": 20
+    },
+    {
+      "level": 102,
+      "attempt": 3,
+      "source": "llm-assisted",
+      "steps": 20
+    },
+    {
+      "level": 103,
+      "attempt": 1,
+      "source": "human",
+      "steps": 22
+    },
+    {
+      "level": 103,
+      "attempt": 2,
+      "source": "human",
+      "steps": 22
+    },
+    {
+      "level": 103,
+      "attempt": 3,
+      "source": "llm-generated",
+      "steps": 23
+    }
+  ],
+  "validation_attempts": [
+    {
+      "level": 101,
+      "attempt": 4,
+      "source": "llm-assisted",
+      "steps": 9
+    },
+    {
+      "level": 102,
+      "attempt": 4,
+      "source": "llm-assisted",
+      "steps": 20
+    },
+    {
+      "level": 103,
+      "attempt": 4,
+      "source": "llm-assisted",
+      "steps": 22
+    }
+  ]
+}

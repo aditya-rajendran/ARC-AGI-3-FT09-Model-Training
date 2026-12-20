@@ -1,0 +1,37 @@
+{
+  "base_model": "unsloth/Qwen3.5-4B",
+  "base_revision": "3764fa359b9082ea5a1e4a5e3ac3aaf6e9671636",
+  "lora": {
+    "r": 16,
+    "lora_alpha": 16,
+    "lora_dropout": 0,
+    "finetune_vision_layers": false,
+    "finetune_language_layers": true,
+    "finetune_attention_modules": true,
+    "finetune_mlp_modules": true
+  },
+  "learning_rate": 0.0001,
+  "epochs": 3,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "seed": 42,
+  "environment": {
+    "python": "3.12.14 (main, Sep  2 2026, 23:27:36) [GCC 15.3.0]",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.14.1",
+      "transformers": "5.17.0",
+      "unsloth": "2026.11.12",
+      "unsloth_zoo": "2026.11.12",
+      "accelerate": "1.16.0",
+      "bitsandbytes": "0.50.2",
+      "arc-agi": null,
+      "numpy": "2.5.3",
+      "pyarrow": "25.0.0",
+      "pillow": "12.3.0"
+    },
+    "cuda": "13.0",
+    "gpu": "NVIDIA RTX 4000 Ada Generation",
+    "gpu_memory_bytes": 20991901696
+  }
+}
